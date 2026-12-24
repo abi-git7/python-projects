@@ -9,10 +9,10 @@ A CSV file of synthetic patient records with intentionally introduced errors was
 5. unit
 6. collected
 7. completed
-8. Errors introduced:
 
-Missing values
-1. Erroneous values (eg. negative or abnormally low/high results)
-2. Turnaround time breaches (tests completed outside the allowed turnaround window)
+Errors introduced:
+1. Missing values
+2. Erroneous values (eg. negative or abnormally low/high results)
+3. Turnaround time breaches (tests completed outside the allowed turnaround window)
 
 This tracker flags both erroneous test results and turnaround time breaches.
