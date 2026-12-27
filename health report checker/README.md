@@ -23,10 +23,11 @@ Errors introduced:
 VALIDATION RULES
 
 | Rule / Mask | Condition | Flag Label 
-| nan_mask | results["value"].isna() | 'Missing Test Value'
-| neg_mask | (num_value < 0).fillna(False) | 'Repeat'
-| glucose_oor_mask` | Glucose test outside expected range of <5 and >=10  | 'Repeat Glucose'
-| ott_mask | Turnaround time exceeds threshold of 2 weeks | 'Out of Turnaround Time'
+
+1. | nan_mask | results["value"].isna() | 'Missing Test Value'
+2. | neg_mask | (num_value < 0).fillna(False) | 'Repeat'
+3. | glucose_oor_mask` | Glucose test outside expected range of <5 and >=10  | 'Repeat Glucose'
+4. | ott_mask | Turnaround time exceeds threshold of 2 weeks | 'Out of Turnaround Time'
 
 DEVELOPMENT AND AI USAGE
 
