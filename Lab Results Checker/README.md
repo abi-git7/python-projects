@@ -1,4 +1,4 @@
-# Lab Results Validation Tracker
+# Lab Results Validation Checker
 
 WHAT THIS SCRIPT DOES
 
