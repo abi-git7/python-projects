@@ -1,9 +1,11 @@
 # Lab Results Validation Tracker
 
 WHAT THIS SCRIPT DOES
+
 I built a lightweight Python pandas script that audits synthetic lab results from `lab_results_with_errors.csv` and flags data quality, value, and turnaround issues, then exportin the audited CSV with a semicolon-delimited Flags column.
 
 PROBLEM 
+
 Drawing from my own laboratory experience where manual result reviews are slow and error-prone, I built an MVP checker using a synthetic CSV of patient records (HbA1c, Glucose (fasting), and Glucose (random)) with intentionally injected errors across 7 columns:
 1. patient_id
 2. sample_id
@@ -19,6 +21,7 @@ Errors introduced:
 3. Turnaround time breaches (tests completed outside the allowed turnaround window)
 
 VALIDATION RULES
+
 | Rule / Mask | Condition | Flag Label 
 | nan_mask | results["value"].isna() | 'Missing Test Value'
 | neg_mask | (num_value < 0).fillna(False) | 'Repeat'
@@ -26,4 +29,5 @@ VALIDATION RULES
 | ott_mask | Turnaround time exceeds threshold of 2 weeks | 'Out of Turnaround Time'
 
 DEVELOPMENT AND AI USAGE
+
 Built with AI assistance for debugging and syntax refinement. Problem refinement, validation rules, data checks, logic, and code review were designed and tested by me.
